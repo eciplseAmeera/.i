@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body { text-align: center; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #ffe6f0; margin-top: 15%; }
+        button { padding: 15px 30px; font-size: 18px; border-radius: 25px; border: none; cursor: pointer; margin: 10px; }
+        #yes { background-color: #ff4d88; color: white; font-weight: bold; }
+        #no { background-color: #cccccc; color: white; position: absolute; }
+    </style>
+</head>
+<body>
+    <h1> can we play roblox splspslpslspspspsl</h1>
+    <button id="yes" onclick="alert('OKAY AYAYAYAYA')">Yes!</button>
+    <button id="no" onmouseover="moveButton()">No</button>
+
+    <script>
+        function moveButton() {
+            var x = Math.random() * (window.innerWidth - 100);
+            var y = Math.random() * (window.innerHeight - 100);
+            document.getElementById('no').style.left = x + 'px';
+            document.getElementById('no').style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>
